@@ -1,0 +1,21 @@
+{
+  "name": "parcel-shift",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.7"
+  },
+  "description": "A browser delivery game with a van, a drone, and six parcels.",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

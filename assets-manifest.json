@@ -1,0 +1,1374 @@
+{
+  "date": "2026-09-23",
+  "assets": [
+    {
+      "id": "cars/van",
+      "url": "/assets/cars/van.glb",
+      "source": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "bytes": 175664,
+      "sha256": "ed4ed56e8e5ed98db050af09ed2062b3b6bb7b93eab1e563cb6774b387b233a1",
+      "nativeBounds": {
+        "min": [
+          -0.75,
+          -0.0,
+          -1.4
+        ],
+        "max": [
+          0.75,
+          1.35,
+          1.35
+        ],
+        "size": [
+          1.5,
+          1.35,
+          2.75
+        ]
+      },
+      "triangles": 2082,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": [
+        "wheel-front-right",
+        "wheel-front-left",
+        "wheel-back-right",
+        "wheel-back-left",
+        "body"
+      ]
+    },
+    {
+      "id": "cars/delivery",
+      "url": "/assets/cars/delivery.glb",
+      "source": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "bytes": 240264,
+      "sha256": "426a3e3a2c242c05c889b1445ba02ef95b2c8b7cd6f597e1275ef736a826014b",
+      "nativeBounds": {
+        "min": [
+          -0.75,
+          -0.0,
+          -1.65
+        ],
+        "max": [
+          0.75,
+          1.65,
+          1.6
+        ],
+        "size": [
+          1.5,
+          1.65,
+          3.25
+        ]
+      },
+      "triangles": 2476,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "cars/sedan",
+      "url": "/assets/cars/sedan.glb",
+      "source": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "bytes": 172216,
+      "sha256": "b532ea7d2c59f7f6b22b138cf1955218a2c1898f1cea932af4d3fd563c3959b7",
+      "nativeBounds": {
+        "min": [
+          -0.75,
+          -0.0,
+          -1.3
+        ],
+        "max": [
+          0.75,
+          1.3,
+          1.25
+        ],
+        "size": [
+          1.5,
+          1.3,
+          2.55
+        ]
+      },
+      "triangles": 2032,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "cars/taxi",
+      "url": "/assets/cars/taxi.glb",
+      "source": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "bytes": 175608,
+      "sha256": "3803539718ffd3b84b515dbce8ed6b489f1ff5be58edb1903d2c5db5c584bdc7",
+      "nativeBounds": {
+        "min": [
+          -0.75,
+          -0.0,
+          -1.4
+        ],
+        "max": [
+          0.75,
+          1.5,
+          1.35
+        ],
+        "size": [
+          1.5,
+          1.5,
+          2.75
+        ]
+      },
+      "triangles": 2072,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "cars/suv",
+      "url": "/assets/cars/suv.glb",
+      "source": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "bytes": 207572,
+      "sha256": "9df31f6e89e927a8176fc792aa125f0b19dc1ba29d2025bfef7c4f4d6ab1778a",
+      "nativeBounds": {
+        "min": [
+          -0.75,
+          -0.0,
+          -1.35
+        ],
+        "max": [
+          0.75,
+          1.3,
+          1.35
+        ],
+        "size": [
+          1.5,
+          1.3,
+          2.7
+        ]
+      },
+      "triangles": 2474,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "cars/box",
+      "url": "/assets/cars/box.glb",
+      "source": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "bytes": 14108,
+      "sha256": "b773815c791d2708a2a70f1a9bb6d197d7211269ad96e273f9e364ea536c1b18",
+      "nativeBounds": {
+        "min": [
+          -0.3575,
+          0.0,
+          -0.3575
+        ],
+        "max": [
+          0.3575,
+          0.715,
+          0.3575
+        ],
+        "size": [
+          0.715,
+          0.715,
+          0.715
+        ]
+      },
+      "triangles": 124,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "cars/cone",
+      "url": "/assets/cars/cone.glb",
+      "source": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "bytes": 16696,
+      "sha256": "d6659fc365de47c5d056b14f3d3fb3e191d3a5b869c43171753621dcf14b76bd",
+      "nativeBounds": {
+        "min": [
+          -0.2381,
+          0.0,
+          -0.2381
+        ],
+        "max": [
+          0.2381,
+          0.5952,
+          0.2381
+        ],
+        "size": [
+          0.4762,
+          0.5952,
+          0.4762
+        ]
+      },
+      "triangles": 172,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/road-straight",
+      "url": "/assets/roads/road-straight.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 5248,
+      "sha256": "f8f744fb6fc96dedd5ad1f763b550166f2624a3757bf36b4b39969d2e7cacac5",
+      "nativeBounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.02,
+          1.0
+        ]
+      },
+      "triangles": 44,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/road-crossroad-line",
+      "url": "/assets/roads/road-crossroad-line.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 9692,
+      "sha256": "87bde0f75b741d4d66e5992e003bb70ceb42847f32092e38c54893babbc4f7e9",
+      "nativeBounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.02,
+          1.0
+        ]
+      },
+      "triangles": 108,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/road-intersection-line",
+      "url": "/assets/roads/road-intersection-line.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 7492,
+      "sha256": "a9a202594178362e89ae62b1d9cbfbc7c892f9fcb8564d014cdd96a81823a8d9",
+      "nativeBounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.02,
+          1.0
+        ]
+      },
+      "triangles": 76,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/road-bend",
+      "url": "/assets/roads/road-bend.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 20164,
+      "sha256": "9752f63448c8e7a3d30ca2e0e1bb6784c5adb72b56a2b05667be8d546c1674bc",
+      "nativeBounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.02,
+          1.0
+        ]
+      },
+      "triangles": 260,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/road-crossing",
+      "url": "/assets/roads/road-crossing.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 8700,
+      "sha256": "eb8575335f77da513add4a5277a7b60cad4886c07966f024b15cf55e5966cde3",
+      "nativeBounds": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.02,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.02,
+          1.0
+        ]
+      },
+      "triangles": 104,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/light-curved",
+      "url": "/assets/roads/light-curved.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 9492,
+      "sha256": "154dcce9d58ec2cd165e26c91a89c97bdd2838cf06d255099b3570df84f82ec6",
+      "nativeBounds": {
+        "min": [
+          -0.025,
+          0.0,
+          -0.2
+        ],
+        "max": [
+          0.025,
+          0.675,
+          0.025
+        ],
+        "size": [
+          0.05,
+          0.675,
+          0.225
+        ]
+      },
+      "triangles": 92,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/traffic-light",
+      "url": "/assets/roads/traffic-light.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 20344,
+      "sha256": "6c9ee253b7370e1043168493b2e662b349484a0cdd02100cff04d9d8d1bd9abb",
+      "nativeBounds": {
+        "min": [
+          -0.0726,
+          0.0,
+          -0.045
+        ],
+        "max": [
+          0.045,
+          0.515,
+          0.045
+        ],
+        "size": [
+          0.1176,
+          0.515,
+          0.09
+        ]
+      },
+      "triangles": 212,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/road-sign-stop",
+      "url": "/assets/roads/road-sign-stop.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 10720,
+      "sha256": "0991181f37171daf8d2501e436a688e46ea2bcebb5e27aa451640fcbaab107ef",
+      "nativeBounds": {
+        "min": [
+          -0.0514,
+          0.0,
+          -0.0691
+        ],
+        "max": [
+          0.0261,
+          0.4941,
+          0.0691
+        ],
+        "size": [
+          0.0775,
+          0.4941,
+          0.1382
+        ]
+      },
+      "triangles": 104,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/road-sign-street",
+      "url": "/assets/roads/road-sign-street.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 15948,
+      "sha256": "570ab030366f549575f0b111fca3965aa8d103043bd3a002f40fad2a3f8175c1",
+      "nativeBounds": {
+        "min": [
+          -0.1713,
+          0.0,
+          -0.025
+        ],
+        "max": [
+          0.025,
+          0.475,
+          0.1712
+        ],
+        "size": [
+          0.1963,
+          0.475,
+          0.1962
+        ]
+      },
+      "triangles": 154,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "roads/dumpster",
+      "url": "/assets/roads/dumpster.glb",
+      "source": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "bytes": 24456,
+      "sha256": "c60ebecc23487c38b5e0750856a3b50744d2ea12b3c83ad03d537e5a4670777a",
+      "nativeBounds": {
+        "min": [
+          -0.13,
+          0.0,
+          -0.185
+        ],
+        "max": [
+          0.145,
+          0.2094,
+          0.185
+        ],
+        "size": [
+          0.275,
+          0.2094,
+          0.37
+        ]
+      },
+      "triangles": 234,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/building-type-a",
+      "url": "/assets/homes/building-type-a.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 98604,
+      "sha256": "49f32e20b9dcd24b1c8f6d6488807b8c8cb684cbb595bfb0bb36ad903e470faa",
+      "nativeBounds": {
+        "min": [
+          -0.65,
+          0.0,
+          -0.5141
+        ],
+        "max": [
+          0.65,
+          0.8335,
+          0.5141
+        ],
+        "size": [
+          1.3,
+          0.8335,
+          1.0281
+        ]
+      },
+      "triangles": 1174,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/building-type-b",
+      "url": "/assets/homes/building-type-b.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 146720,
+      "sha256": "a964a10c51bb334be677657fd8fa483531974dd15b4243575990192818e2300e",
+      "nativeBounds": {
+        "min": [
+          -0.914,
+          0.0,
+          -0.57
+        ],
+        "max": [
+          0.914,
+          1.1375,
+          0.57
+        ],
+        "size": [
+          1.828,
+          1.1375,
+          1.14
+        ]
+      },
+      "triangles": 1748,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/building-type-c",
+      "url": "/assets/homes/building-type-c.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 99592,
+      "sha256": "86a69f30f1a09461283e158514945ae5cc9d56357b0ddc83a9a3f0eecd113591",
+      "nativeBounds": {
+        "min": [
+          -0.6432,
+          0.0,
+          -0.5141
+        ],
+        "max": [
+          0.6432,
+          1.0335,
+          0.5141
+        ],
+        "size": [
+          1.2864,
+          1.0335,
+          1.0281
+        ]
+      },
+      "triangles": 1196,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/building-type-f",
+      "url": "/assets/homes/building-type-f.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 138536,
+      "sha256": "6f778f50d7f03c86f9a018e428cf8ffdd9e918df09954c0651d1c9559584a22b",
+      "nativeBounds": {
+        "min": [
+          -0.714,
+          0.0,
+          -0.7029
+        ],
+        "max": [
+          0.714,
+          1.1375,
+          0.7029
+        ],
+        "size": [
+          1.428,
+          1.1375,
+          1.4059
+        ]
+      },
+      "triangles": 1616,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/building-type-j",
+      "url": "/assets/homes/building-type-j.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 99512,
+      "sha256": "fbdce9cb6bb6cf60a861bab36a896403aff604afbf2cb2b86676ae6f49fa2de3",
+      "nativeBounds": {
+        "min": [
+          -0.685,
+          0.0,
+          -0.458
+        ],
+        "max": [
+          0.685,
+          1.0375,
+          0.458
+        ],
+        "size": [
+          1.37,
+          1.0375,
+          0.916
+        ]
+      },
+      "triangles": 1210,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/building-type-n",
+      "url": "/assets/homes/building-type-n.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 139464,
+      "sha256": "f2a29ececcca4a27bbef187caba0e7bb0e35de7a0de9742a8b8440ce6874c48c",
+      "nativeBounds": {
+        "min": [
+          -0.8921,
+          0.0,
+          -0.6889
+        ],
+        "max": [
+          0.8921,
+          1.1375,
+          0.6889
+        ],
+        "size": [
+          1.7843,
+          1.1375,
+          1.3779
+        ]
+      },
+      "triangles": 1612,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/tree-small",
+      "url": "/assets/homes/tree-small.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 5812,
+      "sha256": "5f63359e5f392609d7617cc98070855ca1ffd4f4b4bc3978a5ff56ece88a58d6",
+      "nativeBounds": {
+        "min": [
+          -0.1052,
+          0.0,
+          -0.1215
+        ],
+        "max": [
+          0.1052,
+          0.567,
+          0.1215
+        ],
+        "size": [
+          0.2104,
+          0.567,
+          0.243
+        ]
+      },
+      "triangles": 42,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/tree-large",
+      "url": "/assets/homes/tree-large.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 5812,
+      "sha256": "16d1f95c149bc727a953a473cf20bf21de9bf1a88747c4f9d2eeb4ac7d43e291",
+      "nativeBounds": {
+        "min": [
+          -0.1052,
+          0.0,
+          -0.1215
+        ],
+        "max": [
+          0.1052,
+          0.767,
+          0.1215
+        ],
+        "size": [
+          0.2104,
+          0.767,
+          0.243
+        ]
+      },
+      "triangles": 42,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "homes/planter",
+      "url": "/assets/homes/planter.glb",
+      "source": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "bytes": 20368,
+      "sha256": "a876e87d908f0397dcaf94b7705835447825c4c5b39195319535415386542c17",
+      "nativeBounds": {
+        "min": [
+          -0.2,
+          0.0,
+          -0.1506
+        ],
+        "max": [
+          0.2,
+          0.1771,
+          0.1494
+        ],
+        "size": [
+          0.4,
+          0.1771,
+          0.3
+        ]
+      },
+      "triangles": 204,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-a",
+      "url": "/assets/commercial/building-a.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 108936,
+      "sha256": "5cf220f90ee3f21e7abe38055ca409a48aa8ef1d5ffab6e2deb99e5a5e1ed5e0",
+      "nativeBounds": {
+        "min": [
+          -0.4418,
+          0.0,
+          -0.47
+        ],
+        "max": [
+          0.4418,
+          1.293,
+          0.47
+        ],
+        "size": [
+          0.8836,
+          1.293,
+          0.94
+        ]
+      },
+      "triangles": 1252,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-b",
+      "url": "/assets/commercial/building-b.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 106408,
+      "sha256": "3b5d3ac0799c024781d92bb15971d42f4f8e380554dc5cf6a40c2f07d948947a",
+      "nativeBounds": {
+        "min": [
+          -0.485,
+          0.0,
+          -0.47
+        ],
+        "max": [
+          0.485,
+          1.293,
+          0.47
+        ],
+        "size": [
+          0.97,
+          1.293,
+          0.94
+        ]
+      },
+      "triangles": 1276,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-c",
+      "url": "/assets/commercial/building-c.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 102788,
+      "sha256": "f6887608a95a165503561730252c30506938803731c6546efca12bd47b1666bd",
+      "nativeBounds": {
+        "min": [
+          -0.4418,
+          0.0,
+          -0.545
+        ],
+        "max": [
+          0.4418,
+          0.893,
+          0.545
+        ],
+        "size": [
+          0.8836,
+          0.893,
+          1.09
+        ]
+      },
+      "triangles": 1195,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-f",
+      "url": "/assets/commercial/building-f.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 148952,
+      "sha256": "633a25f7fb3ccf98e304a885a36ed900aecee5bde7ecd554729dec753cceea78",
+      "nativeBounds": {
+        "min": [
+          -0.42,
+          0.0,
+          -0.515
+        ],
+        "max": [
+          0.42,
+          1.693,
+          0.515
+        ],
+        "size": [
+          0.84,
+          1.693,
+          1.03
+        ]
+      },
+      "triangles": 1794,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-i",
+      "url": "/assets/commercial/building-i.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 209728,
+      "sha256": "3e572277d3eead30e24668a653ec6a11a488228a219d4902f08638cbca7c3dfe",
+      "nativeBounds": {
+        "min": [
+          -0.62,
+          0.0,
+          -0.651
+        ],
+        "max": [
+          0.62,
+          1.68,
+          0.651
+        ],
+        "size": [
+          1.24,
+          1.68,
+          1.302
+        ]
+      },
+      "triangles": 2544,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-k",
+      "url": "/assets/commercial/building-k.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 246976,
+      "sha256": "afd36f573b9d6a6a890675aa0fbe762b29efb6258f322990752d79d9f0da42c6",
+      "nativeBounds": {
+        "min": [
+          -1.0418,
+          0.0,
+          -0.471
+        ],
+        "max": [
+          1.0418,
+          1.47,
+          0.471
+        ],
+        "size": [
+          2.0836,
+          1.47,
+          0.942
+        ]
+      },
+      "triangles": 2960,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-m",
+      "url": "/assets/commercial/building-m.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 301004,
+      "sha256": "1cdc717ac86a0479043ff0d0146142f5dfc2622c0e3aaac484fad5807f94d580",
+      "nativeBounds": {
+        "min": [
+          -0.62,
+          0.0,
+          -0.621
+        ],
+        "max": [
+          0.62,
+          3.15,
+          0.621
+        ],
+        "size": [
+          1.24,
+          3.15,
+          1.242
+        ]
+      },
+      "triangles": 3740,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/building-skyscraper-a",
+      "url": "/assets/commercial/building-skyscraper-a.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 111336,
+      "sha256": "d8339bbb75944ff91d1ec9a70ec6dead71bd98b94a42d3dd0fc1f3b107ddbe85",
+      "nativeBounds": {
+        "min": [
+          -0.68,
+          0.0,
+          -0.68
+        ],
+        "max": [
+          0.68,
+          2.88,
+          0.68
+        ],
+        "size": [
+          1.36,
+          2.88,
+          1.36
+        ]
+      },
+      "triangles": 1292,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/detail-awning",
+      "url": "/assets/commercial/detail-awning.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 5528,
+      "sha256": "386978daf81dc11ac601638f19a41918a391ff882a8c518ae5a3215a1bed4d8a",
+      "nativeBounds": {
+        "min": [
+          -0.2,
+          -0.0,
+          0.1
+        ],
+        "max": [
+          0.2,
+          0.4,
+          0.2479
+        ],
+        "size": [
+          0.4,
+          0.4,
+          0.1479
+        ]
+      },
+      "triangles": 40,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "commercial/detail-parasol-a",
+      "url": "/assets/commercial/detail-parasol-a.glb",
+      "source": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "bytes": 10320,
+      "sha256": "70e636bea8dc67c3bfd19b163333e824356118458c8c401017322ec43c10a7f7",
+      "nativeBounds": {
+        "min": [
+          -0.1732,
+          0.0,
+          -0.2
+        ],
+        "max": [
+          0.1732,
+          0.45,
+          0.2
+        ],
+        "size": [
+          0.3464,
+          0.45,
+          0.4
+        ]
+      },
+      "triangles": 96,
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "nodeNames": null
+    },
+    {
+      "id": "people/character-male-a",
+      "url": "/assets/people/character-male-a.glb",
+      "source": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "bytes": 246916,
+      "sha256": "77572792bfe2773b715b8cd8e18644b52b3e1f155fe10450254b50f9c364382a",
+      "animations": [
+        "static",
+        "idle",
+        "walk",
+        "sprint",
+        "jump",
+        "fall",
+        "crouch",
+        "sit",
+        "drive",
+        "die",
+        "pick-up",
+        "emote-yes",
+        "emote-no",
+        "holding-right",
+        "holding-left",
+        "holding-both",
+        "holding-right-shoot",
+        "holding-left-shoot",
+        "holding-both-shoot",
+        "attack-melee-right",
+        "attack-melee-left",
+        "attack-kick-right",
+        "attack-kick-left",
+        "interact-right",
+        "interact-left",
+        "wheelchair-sit",
+        "wheelchair-look-left",
+        "wheelchair-look-right",
+        "wheelchair-move-forward",
+        "wheelchair-move-back",
+        "wheelchair-move-left",
+        "wheelchair-move-right"
+      ],
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "skeleton": true,
+      "scaleDirection": "Normalize bind-pose Box3 to 1.7–1.85 world metres; foot grounding must be visually checked."
+    },
+    {
+      "id": "people/character-male-c",
+      "url": "/assets/people/character-male-c.glb",
+      "source": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "bytes": 263104,
+      "sha256": "672a6506f7475bbd655da1d7ff712c1729a430f134c62385a4e5d3c1378acb40",
+      "animations": [
+        "static",
+        "idle",
+        "walk",
+        "sprint",
+        "jump",
+        "fall",
+        "crouch",
+        "sit",
+        "drive",
+        "die",
+        "pick-up",
+        "emote-yes",
+        "emote-no",
+        "holding-right",
+        "holding-left",
+        "holding-both",
+        "holding-right-shoot",
+        "holding-left-shoot",
+        "holding-both-shoot",
+        "attack-melee-right",
+        "attack-melee-left",
+        "attack-kick-right",
+        "attack-kick-left",
+        "interact-right",
+        "interact-left",
+        "wheelchair-sit",
+        "wheelchair-look-left",
+        "wheelchair-look-right",
+        "wheelchair-move-forward",
+        "wheelchair-move-back",
+        "wheelchair-move-left",
+        "wheelchair-move-right"
+      ],
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "skeleton": true,
+      "scaleDirection": "Normalize bind-pose Box3 to 1.7–1.85 world metres; foot grounding must be visually checked."
+    },
+    {
+      "id": "people/character-male-f",
+      "url": "/assets/people/character-male-f.glb",
+      "source": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "bytes": 249388,
+      "sha256": "ed151fc47c5cd6be9693c524e92f045170c965819f4f81b28ed66dcc3c1085bf",
+      "animations": [
+        "static",
+        "idle",
+        "walk",
+        "sprint",
+        "jump",
+        "fall",
+        "crouch",
+        "sit",
+        "drive",
+        "die",
+        "pick-up",
+        "emote-yes",
+        "emote-no",
+        "holding-right",
+        "holding-left",
+        "holding-both",
+        "holding-right-shoot",
+        "holding-left-shoot",
+        "holding-both-shoot",
+        "attack-melee-right",
+        "attack-melee-left",
+        "attack-kick-right",
+        "attack-kick-left",
+        "interact-right",
+        "interact-left",
+        "wheelchair-sit",
+        "wheelchair-look-left",
+        "wheelchair-look-right",
+        "wheelchair-move-forward",
+        "wheelchair-move-back",
+        "wheelchair-move-left",
+        "wheelchair-move-right"
+      ],
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "skeleton": true,
+      "scaleDirection": "Normalize bind-pose Box3 to 1.7–1.85 world metres; foot grounding must be visually checked."
+    },
+    {
+      "id": "people/character-female-a",
+      "url": "/assets/people/character-female-a.glb",
+      "source": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "bytes": 273448,
+      "sha256": "8cfcff43460da8b421f2a7fdfb43ec177321cad2746db9497cbf128d5806e2a8",
+      "animations": [
+        "static",
+        "idle",
+        "walk",
+        "sprint",
+        "jump",
+        "fall",
+        "crouch",
+        "sit",
+        "drive",
+        "die",
+        "pick-up",
+        "emote-yes",
+        "emote-no",
+        "holding-right",
+        "holding-left",
+        "holding-both",
+        "holding-right-shoot",
+        "holding-left-shoot",
+        "holding-both-shoot",
+        "attack-melee-right",
+        "attack-melee-left",
+        "attack-kick-right",
+        "attack-kick-left",
+        "interact-right",
+        "interact-left",
+        "wheelchair-sit",
+        "wheelchair-look-left",
+        "wheelchair-look-right",
+        "wheelchair-move-forward",
+        "wheelchair-move-back",
+        "wheelchair-move-left",
+        "wheelchair-move-right"
+      ],
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "skeleton": true,
+      "scaleDirection": "Normalize bind-pose Box3 to 1.7–1.85 world metres; foot grounding must be visually checked."
+    },
+    {
+      "id": "people/character-female-b",
+      "url": "/assets/people/character-female-b.glb",
+      "source": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "bytes": 252140,
+      "sha256": "2288438e7baf9acc91a870c82dc00d66710bb486592cfc3474ef8ed93a03863a",
+      "animations": [
+        "static",
+        "idle",
+        "walk",
+        "sprint",
+        "jump",
+        "fall",
+        "crouch",
+        "sit",
+        "drive",
+        "die",
+        "pick-up",
+        "emote-yes",
+        "emote-no",
+        "holding-right",
+        "holding-left",
+        "holding-both",
+        "holding-right-shoot",
+        "holding-left-shoot",
+        "holding-both-shoot",
+        "attack-melee-right",
+        "attack-melee-left",
+        "attack-kick-right",
+        "attack-kick-left",
+        "interact-right",
+        "interact-left",
+        "wheelchair-sit",
+        "wheelchair-look-left",
+        "wheelchair-look-right",
+        "wheelchair-move-forward",
+        "wheelchair-move-back",
+        "wheelchair-move-left",
+        "wheelchair-move-right"
+      ],
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "skeleton": true,
+      "scaleDirection": "Normalize bind-pose Box3 to 1.7–1.85 world metres; foot grounding must be visually checked."
+    },
+    {
+      "id": "people/character-female-d",
+      "url": "/assets/people/character-female-d.glb",
+      "source": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "bytes": 258760,
+      "sha256": "67f61708743bd34f91a4c2ba8160b61bf2e7d4ec2ca6647dfe99873422561410",
+      "animations": [
+        "static",
+        "idle",
+        "walk",
+        "sprint",
+        "jump",
+        "fall",
+        "crouch",
+        "sit",
+        "drive",
+        "die",
+        "pick-up",
+        "emote-yes",
+        "emote-no",
+        "holding-right",
+        "holding-left",
+        "holding-both",
+        "holding-right-shoot",
+        "holding-left-shoot",
+        "holding-both-shoot",
+        "attack-melee-right",
+        "attack-melee-left",
+        "attack-kick-right",
+        "attack-kick-left",
+        "interact-right",
+        "interact-left",
+        "wheelchair-sit",
+        "wheelchair-look-left",
+        "wheelchair-look-right",
+        "wheelchair-move-forward",
+        "wheelchair-move-back",
+        "wheelchair-move-left",
+        "wheelchair-move-right"
+      ],
+      "textures": [
+        "Textures/colormap.png"
+      ],
+      "skeleton": true,
+      "scaleDirection": "Normalize bind-pose Box3 to 1.7–1.85 world metres; foot grounding must be visually checked."
+    }
+  ],
+  "notes": "Raw authored Kenney files copied unchanged. Every GLB uses relative Textures/colormap.png; copied beside models. Native Y-up; use actual Box3 to normalize. Vehicle +Z is forward as front wheel node names confirm."
+}

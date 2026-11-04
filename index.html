@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <meta name="theme-color" content="#f4b942" />
+    <title>街角速递 · PARCEL SHIFT</title>
+  </head>
+  <body>
+    <main id="game" aria-label="街角速递 3D 游戏">
+      <div id="viewport"></div>
+
+      <section id="loading" class="overlay visible" role="status" aria-live="polite">
+        <div class="loading-card">
+          <div class="mini-label">AFTERNOON ROUTE · 130 M</div>
+          <h1>街角速递</h1>
+          <h2>PARCEL SHIFT</h2>
+          <div class="loading-track"><i id="load-bar"></i></div>
+          <p id="load-copy">正在装订城市资产…</p>
+          <button id="retry-load" class="primary hidden" type="button">重新加载素材</button>
+        </div>
+      </section>
+
+      <section id="start" class="overlay hidden" role="dialog" aria-modal="true">
+        <div class="start-card">
+          <div class="mini-label">一班 · 六票 · 晴朗午后</div>
+          <h1>街角速递</h1>
+          <h2>PARCEL SHIFT</h2>
+          <p>装车出发，沿真实街道完成地面收件；轻件可以交给车顶无人机，飞越屋顶送去最后一程。</p>
+          <div class="route-preview"><span>01 装货</span><i></i><span>02 驾驶</span><i></i><span>03 飞行</span><i></i><span>04 回站</span></div>
+          <button id="start-button" class="primary" type="button">开始本班</button>
+          <small>WASD / 方向键驾驶 · E 互动 · Q 无人机 · C 俯视 · Esc 暂停</small>
+        </div>
+      </section>
+
+      <header id="hud" class="hidden">
+        <div class="brand"><b>街角速递</b><span>PARCEL SHIFT</span></div>
+        <div class="stat-strip">
+          <label>营业用时<strong id="time">00:00</strong></label>
+          <label>已送达<strong id="delivery-count">0 / 6</strong></label>
+          <label>本班收入<strong id="money">¥0</strong></label>
+          <label>无人机<strong id="drone-battery">停靠 100%</strong></label>
+          <label>模式 / 时速<strong id="drive-status">驾驶 · 0 km/h</strong></label>
+        </div>
+        <div class="header-actions">
+          <button id="camera-button" class="icon-button" type="button" title="切换俯视镜头 (C)">俯视</button>
+          <button id="sound-button" class="icon-button" type="button" title="静音">声音</button>
+          <button id="pause-button" class="icon-button" type="button" title="暂停">暂停</button>
+        </div>
+      </header>
+
+      <aside id="orders-panel" class="panel hidden">
+        <button id="orders-toggle" class="panel-title orders-title" type="button" aria-expanded="true"><span>本班订单</span><small id="cargo-count">货舱 0/3</small><b>−</b></button>
+        <div id="order-list"></div>
+      </aside>
+
+      <aside id="minimap-panel" class="panel hidden">
+        <div class="panel-title"><span>街区导航</span><small>橙色 · 当前目标</small></div>
+        <canvas id="minimap" width="240" height="240" aria-label="真实道路小地图"></canvas>
+      </aside>
+
+      <section id="route-card" class="route-card hidden">
+        <div class="route-icon">➜</div>
+        <div><small id="route-kicker">下一站</small><strong id="route-title">配送站</strong><p id="route-instruction">在车位按 E 装货</p></div>
+        <button id="route-toggle" type="button" title="折叠导航">×</button>
+      </section>
+
+      <section id="message" class="message hidden" aria-live="polite"></section>
+      <div id="action-progress" class="action-progress hidden"><i></i><span>正在装卸…</span></div>
+
+      <div id="controls" class="controls hidden">
+        <button id="screen-controls-toggle" class="screen-controls-toggle" type="button">屏幕控制</button>
+        <div class="key-row"><kbd>W A S D</kbd><span>驾驶 / 飞行</span><kbd>E</kbd><span>装卸</span></div>
+        <div class="key-row desktop-help"><kbd>Q</kbd><span>无人机</span><kbd>R</kbd><span>召回</span><kbd>SPACE</kbd><span>手刹 / 加速</span><kbd>C</kbd><span>视角</span></div>
+        <div id="mobile-controls" class="touch-controls">
+          <div class="touch-label">按住油门 / 方向</div>
+          <div class="dpad">
+            <button data-control="forward" aria-label="前进或向北">▲</button>
+            <button data-control="left" aria-label="向左">◀</button>
+            <button data-control="back" aria-label="刹车或向南">▼</button>
+            <button data-control="right" aria-label="向右">▶</button>
+          </div>
+          <div class="touch-actions">
+            <button id="touch-brake-boost" class="action-button" type="button">手刹</button>
+            <button id="touch-interact" class="action-button" type="button">互动 E</button>
+            <button id="touch-drone" class="action-button" type="button">无人机 Q</button>
+            <button id="touch-recall" class="action-button" type="button">召回 R</button>
+          </div>
+        </div>
+      </div>
+
+      <section id="pause" class="overlay hidden" role="dialog" aria-modal="true">
+        <div class="small-card">
+          <div class="mini-label">TAKE A BREATH</div><h2>暂时停车</h2>
+          <p>订单和无人机位置均已保留。</p>
+          <button id="resume-button" class="primary" type="button">继续配送</button>
+          <button id="rescue-button" type="button">回到最近道路 <small>记录一次救援</small></button>
+          <button id="restart-pause" class="text-button" type="button">重新开始本班</button>
+        </div>
+      </section>
+
+      <section id="complete" class="overlay hidden" role="dialog" aria-modal="true">
+        <div class="result-card">
+          <div class="stamp">ROUTE COMPLETE</div><h2>六票全部送达！</h2>
+          <p id="result-summary"></p>
+          <div class="result-grid">
+            <div><small>营业用时</small><strong id="result-time"></strong></div>
+            <div><small>收入</small><strong id="result-money"></strong></div>
+            <div><small>轻微碰撞</small><strong id="result-collisions"></strong></div>
+            <div><small>道路救援</small><strong id="result-rescues"></strong></div>
+          </div>
+          <button id="restart-button" class="primary" type="button">再跑一班</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

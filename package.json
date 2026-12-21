@@ -12,7 +12,7 @@
     "three": "0.170.0"
   },
   "devDependencies": {
-    "vite": "7.3.7"
+    "vite": "7.3.8"
   },
   "description": "A browser delivery game with a van, a drone, and six parcels.",
   "engines": {
